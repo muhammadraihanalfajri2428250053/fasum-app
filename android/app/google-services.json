@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "445618228748",
+    "project_id": "fasum-app-c3558",
+    "storage_bucket": "fasum-app-c3558.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:445618228748:android:339a80c91b9ffe50da2829",
+        "android_client_info": {
+          "package_name": "com.example.fasum"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnqv_SQC59m52U_8kY5Tcq8UEEzLULT4g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
